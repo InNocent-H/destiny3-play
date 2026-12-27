@@ -1,181 +1,24 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>命运3 · 网页试玩</title>
-<meta name="robots" content="noindex,nofollow,noarchive,nosnippet"><meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><link rel="icon" href="data:,"><link rel="license" href="credits.txt">
-<style>html,body{margin:0;background:#0b0e16;color:#fff}body.loading84>:not(#arrival){visibility:hidden}#arrival .arrivalFoot output{white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:.04em}#arrival{--lit:#ffd39a;--sky:#271921;--night:#0d0c14;--fog:#a55a395b;position:fixed;z-index:3000;inset:0;isolation:isolate;color:#fff8e3;background:radial-gradient(ellipse 52% 84% at 74% 43%,var(--fog),transparent 79%),linear-gradient(122deg,var(--sky),var(--night) 68%);font-family:Segoe UI,Microsoft YaHei,sans-serif;transition:opacity .24s ease;overflow:hidden}#arrival.field{--sky:#172737;--lit:#96dbee;--fog:#387aaa4a}#arrival.endless{--sky:#1d142b;--lit:#d0bdff;--fog:#745ffe49}#arrival:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(114deg,#e5c5c111 0 1px,transparent 1px 9.1vw);mask-image:linear-gradient(to right,transparent,#000)}#arrival.complete{opacity:0;pointer-events:none}#arrival svg{position:absolute;left:74%;top:45%;width:min(49vw,78vh);transform:translate(-50%,-50%);color:var(--lit)}#arrival .tracer{opacity:.72;animation:dialRoll 58s linear infinite reverse}#arrival .rim{opacity:.47}#arrival .revolve{opacity:.38;animation:dialRoll 97s linear infinite}#arrival :is(.revolve,.tracer){transform-origin:center}#arrival .revolve circle.point,#arrival .stamp{stroke:none;fill:currentColor}#arrival .stamp{filter:drop-shadow(0 0 15px var(--fog))}#travelBrand,#arrival .destination,#arrival .arrivalFoot{position:absolute;left:8vw}#travelBrand{top:8.5vh;letter-spacing:.19em;color:var(--lit);font:700 clamp(14px,1.19vw,21px) "Segoe UI",sans-serif}#travelBrand b{color:#f8f5ed}#arrival .destination{top:45%;width:49vw;transform:translateY(-50%)}#arrival .platform{font-size:clamp(12px,1.08vw,21px);color:var(--lit);font-weight:600;letter-spacing:.23em}#arrival .title{margin:.2em 0 .3em;letter-spacing:.047em;font:600 min(6.1vw,11vh) "STSong","SimSun",serif}#arrival .advice{font-size:clamp(12px,1vw,19px);line-height:1.93;letter-spacing:.047em;color:#dbd6d3;max-width:29em}#arrival .arrivalFoot{bottom:10vh;width:84vw}#arrival .arrivalState{display:flex;justify-content:space-between;align-items:center;letter-spacing:.16em;color:var(--lit);font-size:clamp(11px,1vw,18px)}#arrival output{font-family:Consolas,monospace;letter-spacing:.05em}#arrival .stations{display:grid;grid-template-columns:repeat(4,1fr);gap:.5vw;margin-top:1.05em}#arrival .stations i{position:relative;overflow:hidden;height:3px;background:#f5f5fe22}#arrival .stations i:before,#arrival .stations .current:after{content:"";position:absolute;inset:0;background:var(--lit)}#arrival .stations i:before{transform-origin:left center;transform:scaleX(var(--load,0));transition:transform .26s}#arrival .stations .current:after{opacity:.49;animation:arriving 1.67s ease-in-out infinite}#arrival.failed .stations{display:none}#travelRetry{margin-top:1em;padding:.62em 2em;border:0;background:var(--lit);color:#15141d;font:inherit;cursor:pointer}@keyframes dialRoll{to{transform:rotate(360deg)}}@keyframes arriving{0%{transform:translate(-100%)}to{transform:translate(100%)}}@media(max-aspect-ratio:1/1){#arrival svg{top:33%;left:50%;width:min(68vw,39vh)}#arrival .destination{text-align:center;top:66%;width:84vw}#arrival .title{font-size:8.7vw}#arrival .advice{margin:auto}}@media(prefers-reduced-motion:reduce){#arrival *,#arrival .stations i:before,#arrival .stations .current:after{animation:none!important;transition:none}}#arrival.firstLight{--lit:#f0d4a5;background:radial-gradient(ellipse 61% 42% at 50% 71%,#30405b 0%,#1c3047 29%,#0c1625 62%,transparent 97%),radial-gradient(ellipse 69% 80% at 50% 21%,#0c1420,#050811 69%,#020308);transition:opacity .48s ease-in-out}#arrival.firstLight:before{background:radial-gradient(ellipse 48% 37% at 50% 55%,#dbeaff17,transparent 99%),radial-gradient(ellipse 74% 17% at 50% 74%,#edc99959,transparent 68%);mask-image:none}#arrival.firstLight .distant{left:0;top:0;width:100%;height:100%;transform:none;opacity:.85}.firstLight .limb{position:absolute;left:50%;top:42%;width:min(51vw,71vh);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 52% 53%,#07101d 14%,#080f1bc2 63%,#88a9bd1a,#ecf6ff80 71%);box-shadow:inset 0 .06em .08em #adc4d65e,inset 0 -.28em .4em #96bade2e,0 -.16em 3em #4d80ad17;mask-image:linear-gradient(#000,transparent 58%)}#arrival .eventHorizon{position:absolute;top:69%;left:50%;width:190vmax;aspect-ratio:1;border-radius:50%;transform:translate(-50%);background:radial-gradient(ellipse closest-side,#01040a 74%,#02050b 92%,#0c1622 98.1%,#273447 99.49%,#7e91a7 99.9%,#d0d3d7);box-shadow:0 -2px 4px #ffe6c196,0 -.25vh 1.5vh #ffe0ab61,0 -.5vh 5vh #81b8ec7d,0 -.2vh 14vh #4174c061;animation:orbit68 4.7s cubic-bezier(.11,.63,.31,1) both}#arrival .eventHorizon i,#arrival .eventHorizon b{position:absolute;left:50%;top:0;transform:translate(-50%,-50%)}#arrival .eventHorizon i{width:50vw;height:35vh;background:radial-gradient(ellipse closest-side,#fffcec 0%,#ffdfacd0 2%,#ffbb6d6b 8%,#ffbc7155 15%,#cda17620 39%,transparent 100%);mix-blend-mode:screen;animation:sunrise68 3.7s ease-out both}#arrival .eventHorizon b{width:67vw;height:.42vh;background:linear-gradient(90deg,transparent,#adcbf857 29%,#fff9da 48%,white 50%,#fff9da 52%,#adcbf857 71%,transparent);filter:blur(1px)}#arrival .firstTitle{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);text-align:center;width:100%}#arrival .insignia{position:relative;display:block;top:0;left:0;margin:0 auto min(3vh,2.2vw);width:min(17vh,17vw);transform:none;color:#ecd2a0;filter:drop-shadow(0 0 22px #e7ba8452)}#arrival .firstTitle h1{font:500 min(10.4vh,8.9vw)/1.24 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;text-transform:uppercase;letter-spacing:.285em;text-align:center;color:#f7f5ef;white-space:nowrap;margin:0;padding:0 0 0 .285em;text-shadow:0 0 .42em #89bcea42;animation:titles68 2s cubic-bezier(.13,.79,.24,1) both}#arrival .firstTitle span{color:var(--lit)}#arrival .folio{display:flex;align-items:center;justify-content:center;gap:1.4em;margin-top:min(4.9vh,3.2vw);color:#b8cede}#arrival .folio i{height:1px;background:linear-gradient(90deg,transparent,#d2e6f998);width:min(15vw,24vh)}#arrival .folio i:last-child{transform:scaleX(-1)}#arrival .folio b{width:7px;height:7px;border:1px solid;border-color:#d9c59d;transform:rotate(45deg)}#arrival.firstLight .arrivalFoot{bottom:5.8%;left:50%;width:min(74vw,470px);transform:translate(-50%);color:#d0dbe6}#arrival.firstLight .arrivalState{letter-spacing:.21em;color:inherit;font-size:clamp(11px,1.32vh,17px)}#arrival.firstLight .stations{gap:5px;margin-top:.85em}#arrival.firstLight .stations i{height:2px}#arrival.firstLight.failed .arrivalFoot{width:85vw;text-align:center}#arrival.firstLight.failed .arrivalState{display:block;color:#ffcf9b}@keyframes orbit68{0%{transform:translate(-50%,2.3vh)}to{transform:translate(-50%)}}@keyframes titles68{0%{letter-spacing:.19em;opacity:.66}to{letter-spacing:.285em;opacity:1}}@keyframes sunrise68{0%{opacity:.15;transform:translate(-50%,-50%) scale(.45)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}@media(prefers-reduced-motion:reduce){#arrival.firstLight{transition:none}}
-</style><link id="gameStyle" rel="stylesheet" media="print" href="screen.css">
-<link rel="preload" as="script" href="runtime-01.js"><link rel="preload" as="script" href="transfer83.js"><link rel="preload" as="script" href="loader.js"><link rel="preload" as="script" href="start83.js"><link rel="preload" as="script" href="runtime-02.js"><link rel="preload" as="script" href="runtime-03.js"><link rel="preload" as="script" href="runtime-04.js"><link rel="preload" as="script" href="runtime-05.js"><link rel="preload" as="script" href="runtime-06.js"><link rel="preload" as="script" href="runtime-07.js"><link rel="preload" as="script" href="runtime-08.js"></head>
-<body class="loading84">
-  <canvas id="world"></canvas>
-  <div id="blind"></div><div id="pair"></div>
-  <div id="hud" class="hidden">
-    <canvas id="visor"></canvas><canvas id="heading" width="1440" height="72"></canvas><div class="range-label"><strong>07</strong><div><h2>自由射击区</h2><span id="fps"></span>　·　ESC 菜单　·　TAB 楼层图</div></div>
-    <div class="session"><div><small>击杀</small><b id="kills">00</b></div><div><small>命中率</small><b id="accuracy">—</b></div><div><small>总伤害</small><b id="damage">0</b></div></div>
-    <div id="reticle" aria-hidden="true"><svg id="hipPattern" viewBox="-30 -30 60 60"><path vector-effect="non-scaling-stroke"/></svg><svg id="boltArc" viewBox="0 0 60 60"><path id="sightReady" pathLength="100" d="M12 48Q30 62 48 48"/></svg><b></b></div><div id="hitmarker">×</div>
-    <div id="guardContact" hidden><svg viewBox="0 0 24 24" aria-label="对方处于复活保护"><path d="M12 2 21 5v6c0 5-4 9-9 11-5-2-9-6-9-11V5z"/><path d="M12 6v11"/></svg></div>
-    <div id="damage-layer"></div><div id="flash"></div>
-    <div id="sides"><small>目标 30</small><b id="westCount"></b><span id="matchTime"></span><b id="eastCount"></b></div><div class="bottom-left"><canvas id="badge" width="120" height="146"></canvas><div class="hero-tag"><span id="heroCode"></span> <b id="heroName"></b></div>
-      <div id="hp"><b id="vital"></b><span id="vitalCap"></span><small id="regenClock" hidden></small></div><div id="motion">站立</div><div id="passive"></div></div>
-    <div id="skills" class="skills"></div>
-    <div class="weapon-info"><small id="weaponName"></small><div class="chamber"><i id="armMark"></i><b id="ammo">30</b><span>/ ∞</span></div><div id="cartridgeMeter" aria-hidden="true"></div><p id="weapon-state"></p><div id="reload-track"><i></i></div></div>
-    <div class="bottom-help" id="bottomKeys">I 检视　/　R 换弹　 /　 T 重置</div>
-    <section id="readout" aria-label="当前状态">
-    <div id="respawnGuard" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 5v6c0 5-4 9-9 11-5-2-9-6-9-11V5z"/><path d="m7.8 11.9 2.9 2.8 5.5-6"/></svg>复活保护 <b></b><i></i></div>
-      <div id="toast" role="status"></div><div id="condition"></div>
-      <div id="skill-event" hidden><kbd id="cast-button"></kbd><b id="cast-title"></b><span id="cast-help"></span></div>
-    </section>
-  </div>
-  <section id="result" hidden aria-live="polite">
-    <div class="report"><span>命运3　 /　 团队竞技　·　目标 30</span>
-      <h2 id="outcome"></h2><div class="result-score"><span>西队</span><b id="finalWest"></b><i>—</i><b id="finalEast"></b><span>东队</span></div>
-      <p id="summary"></p><button id="again">再来一局　 T</button><p id="awaitHost">等待房主开启下一局</p>
-    </div>
-  </section>
-  <main id="menu">
-    <canvas id="portrait" title="拖动旋转角色，双击复位"></canvas><span class="rotateHint">↔　拖动旋转角色　·　双击复位</span>
-    <div class="menu-top">
-      <div class="lobbyBrand"><div class="brand"><svg viewBox="-98 -75 196 150" aria-hidden="true"><ellipse rx="91" ry="36" transform="rotate(-27)" fill="none" stroke="currentColor" stroke-width="2.7" opacity=".68"/><path d="M-59 31 -10-49H2L-45 31ZM-29 31 11-36 54 31H38L11-12-15 31Z"/><path fill="#fff4df" d="M8 13l4-7 12 20H11L4 38H-7Z"/></svg><span>命运<em>3</em></span></div><button type="button" id="lobbyMusic" title="大厅音乐" aria-label="大厅音乐" aria-pressed="true">
-          <svg viewBox="0 0 22 20" aria-hidden="true"><path d="M3 7v6M7 3v14M11 6v8M15 1v18M19 6v8"/><path class="muted" d="M2 18 20 2"/></svg><span>音乐 开</span>
-        </button></div>
-      <nav class="modes" aria-label="选择模式">
-        <a id="pveMode" href="?mode=pve"><svg viewBox="0 0 24 24"><path d="M2 4q10 6 20 0v7q-2 8-10 10Q4 19 2 11zM5 10l5 2m9-2-5 2m-5 3q3 2 6 0"/></svg>单人挑战<small>PVE</small></a>
-        <a id="pvpMode" href="?mode=pvp"><svg viewBox="0 0 24 24"><path d="M2 4l8 5v7l-8-5zm20 0-8 5v7l8-5zM7 17l5 3 5-3"/></svg>团队竞技<small>BOT</small></a>
-        <a id="trainMode" href="?mode=training&amp;map=range"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 0v6M12 18v6M0 12h6M18 12h6"/></svg>训练靶场</a>
-      </nav>
-      <div class="screen51">
-    <button type="button" id="pastOpen" aria-haspopup="dialog" aria-controls="playbill" title="演出战报" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 5h20v5a2 2 0 0 0 0 4v5H2v-5a2 2 0 0 0 0-4zM16 5v3m0 2v4m0 2v3M6 10h7m-7 4h4"/></svg>战报</button>
-        <label class="grade51" title="自动根据负载调节画质。精细保留多重采样，流畅优先响应，兼容关闭高级合成。">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M7 21h10M12 18v3M6 13l4-4 3 3 2-2 3 3"/></svg>
-          <span>画质</span><select id="quality51" aria-label="画质">
-            <option value="auto">自动</option><option value="high">精细</option>
-            <option value="fast">流畅</option><option value="native">兼容</option>
-          </select>
-        </label>
-        <div class="revision"><i></i> 版本 0.75</div>
-      </div>
-    </div>
-    <section class="intro">
-      <nav id="activities" aria-label="单人挑战玩法" hidden>
-        <a id="storyMode" href="?mode=pve" aria-label="剧情副本"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1ZM12 6v14M6 9l3 1m6 0 3-1"/></svg>剧情副本</a>
-        <a id="abyssMode" href="?mode=pve&amp;activity=endless" aria-label="无尽深渊"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 5 10 14L22 5M5 5h14l-7 9ZM10 20l2 2 2-2"/></svg>无尽深渊</a>
-      </nav>
-      <div class="eyebrow">训练基地　 /　 SECTOR 07</div>
-      <h1>山脊靶场</h1>
-      <div class="subtitle">自由训练　<span></span>　移动靶　<span></span>　技能试验区</div>
-      <nav id="parkRoute" data-full aria-label="剧情起点" hidden>
-        <a><em>01</em>完整关卡</a><a><em>02</em>巡游仓库</a><a><em>03</em>剧院决战</a>
-      </nav>
-      <div id="abyssProgress" hidden><div><small>最高纪录</small><strong id="abyssBest">尚未挑战</strong></div><div><small>永久增益</small><span id="abyssPassive">通过第 10 波可选</span></div></div>
-      <section class="operator">
-        <div class="operator-title"><b id="name"></b><em id="code"></em><span id="role"></span><button type="button" id="outfitOpen40" aria-haspopup="dialog" aria-controls="outfit40" title="旋转检视装备与换弹动作"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l8-4 8 4-8 4zM4 7v9l8 5 8-5V7m-8 4v10"/></svg>检视</button><button type="button" id="castAccess" aria-controls="outfit40" aria-haspopup="dialog" title="预览英雄与技能" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h18l-4-4m6 14H4l4 4M11 5l2 4M11 15l2 4"/></svg>切换英雄</button><select id="roster" aria-label="选择英雄，切换将重置训练" hidden></select></div>
-        <div id="kit"></div>
-      </section>
-      <div id="launchRow">
-        <button id="play" disabled>进入训练 <span>››</span></button>
-        <button type="button" id="endActivity" aria-haspopup="dialog" aria-controls="finishChoice" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5V3H4v18h10v-2M9 12h12m-5-5 5 5-5 5"/></svg>结束当前玩法
-      </button>
-      </div>
-      <div id="start-hint">点击捕获鼠标　·　ESC 暂停</div>
-      <p id="error" role="alert"></p>
-    </section>
-    <aside id="squads" hidden>
-      <header><b>组队选择　3V3</b><span id="roomCount">正在连接</span></header>
-      <div class="teams">
-        <button type="button" id="squad1"><small></small><b>西队</b><div></div><em>加入队伍</em></button>
-        <button type="button" id="squad2"><small></small><b>东队</b><div></div><em>加入队伍</em></button>
-      </div>
-      <section id="botControls" hidden>
-        <section class="bot-config"><label>外观与英雄 <select id="botHero"><option value="arc">弧光</option><option value="shadow">影</option></select></label>
-          <label class="no-skill" title="仅影响新添加的机器人，保留射击、走位、换弹和拾取"><input id="botNoSkills" type="checkbox">无技能机器人</label>
-        </section>
-        <div><button id="botAdd1">＋ 西队机器人</button><button id="botRemove1" aria-label="移除西队最后一名机器人">−</button><button id="botAdd2">＋ 东队机器人</button><button id="botRemove2" aria-label="移除东队最后一名机器人">−</button></div>
-      </section>
-      <p id="roomTip">每队最多 3 人　 ·　 M 重新选队</p>
-    </aside>
-    <section class="settings"><label>鼠标灵敏度 <input id="sensitivity" type="range" min="0.1" max="2" step="0.01" value="0.60"><output id="sensitivityValue" for="sensitivity">60%</output></label><label>开镜灵敏度 <input id="adsSens" type="range" min="0.3" max="1.2" step="0.01" value=".65"><output id="adsSensValue" for="adsSens">65%</output></label><label>音量 <input id="volume" type="range" min="0" max="1" step="0.05" value="0.35"></label><label class="check"><input id="unlimited" type="checkbox"> 技能无冷却</label><label class="check"><input id="moving" type="checkbox" checked> 移动靶</label><button id="soundAndView" disabled type="button" aria-haspopup="dialog" aria-controls="optionsPanel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h5m4 0h11M2 12h12m4 0h4M2 18h4m4 0h12"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg>操控与视听</button><button id="reset">重置训练</button></section>
-    <footer><span id="keyLegend">WASD 移动 · SHIFT 切换疾跑 · SPACE 跳跃 · C 蹲伏 · 右键切换瞄准</span><span id="extraKeys">1 / 2 切枪　·　H 临时技能　·　J 面罩　·　I 检视　·　R 换弹　·　T 重置</span></footer>
-  </main>
-  <dialog id="finishChoice" aria-labelledby="finishTitle" aria-describedby="finishDetail">
-  <small id="finishMode"></small>
-  <h2 id="finishTitle">结束当前玩法？</h2>
-  <p id="finishDetail"></p>
-  <div>
-    <button type="button" id="keepActivity" autofocus>返回　<kbd>Esc</kbd></button>
-    <button type="button" id="confirmFinish">确认结束</button>
-  </div>
-</dialog>
-  <dialog id="playbill" aria-labelledby="billName">
-  <header class="billMast"><div><small>命运3　 /　 单人挑战</small><h2 id="billName">演出战报</h2></div>
-    <nav id="pastKinds" aria-label="查看记录">
-      <button type="button" data-shelf="full">完整通关</button>
-      <button type="button" data-shelf="practice">跳关练习</button>
-      <button type="button" data-shelf="endless">无尽深渊</button>
-    </nav>
-    <button type="button" id="pastClose">返回　<kbd>Esc</kbd></button>
-  </header>
-  <div class="billIssue">
-    <div class="billRail"><div>最近战报<button type="button" id="pastPick">查看最佳</button></div>
-      <nav id="pastEntries" aria-label="记录列表"></nav>
-    </div>
-    <article id="pastTicket" tabindex="-1" aria-live="polite" aria-label="战报详情"></article>
-  </div>
-  <footer><span id="pastStatus"></span><small>← →　切换战报</small>
-    <button id="pastCapture" disabled type="button">保存纪念票　↓</button>
-  </footer>
-</dialog>
-<dialog id="outfit40" aria-labelledby="outfitName40">
-    <header>
-      <div><span>命运3</span><h2 id="outfitName40"></h2>
-        <div id="carry67" role="group" aria-label="切换手持武器">
-          <button type="button" data-carry="1" aria-pressed="true"><b>1</b>主武器</button>
-          <button type="button" data-carry="2" aria-pressed="false"><b>2</b>特殊武器</button>
-        </div>
-      </div>
-      <button id="outfitClose40" type="button" autofocus>返回　<kbd>Esc</kbd></button>
-    </header>
-    <nav id="castRail" aria-label="预览英雄" hidden></nav>
-  <section id="castProfile" aria-label="英雄详情" hidden>
-    <small id="castRole"></small>
-    <b id="castPassive"></b>
-    <p id="castRule"></p>
-    <button type="button" id="castDeploy" disabled></button>
-    <span id="castCaution" hidden>切换出战英雄将结束当前对局</span>
-  </section>
-  <nav class="viewcuts" aria-label="检视部位">
-      <button data-cut="full" aria-pressed="true" type="button"><b>01</b>全身</button>
-      <button data-cut="hood" type="button" aria-pressed="false"><b>02</b>头部</button>
-      <button data-cut="weapon" type="button" aria-pressed="false"><b>03</b>持枪</button>
-      <button data-cut="gear" type="button" aria-pressed="false"><b>04</b>背具</button>
-    </nav>
-    <nav id="showSkills" aria-label="技能演示"></nav>
-    <aside>
-      <div id="headAxis68" role="group" aria-label="头部视角" hidden>
-        <button type="button" data-axis="free" aria-pressed="true">自由</button>
-        <button type="button" data-axis="front" aria-pressed="false">正面</button>
-        <button type="button" data-axis="side" aria-pressed="false">侧面</button>
-        <button type="button" data-axis="back" aria-pressed="false">背面</button>
-      </div>
-      <div class="controls40" role="group" aria-label="角色动作">
-        <button type="button" data-act="idle" aria-pressed="true">待机</button>
-        <button type="button" data-act="ads" aria-pressed="false">瞄准</button>
-        <button type="button" data-act="reload" aria-pressed="false">战术换弹</button>
-        <button type="button" data-act="empty" aria-pressed="false">空仓换弹</button>
-        <button type="button" id="speed40" aria-label="慢速播放" aria-pressed="false">1.0×</button>
-        <button type="button" id="pause40" aria-pressed="false">暂停</button>
-      </div>
-      <div id="progress40" hidden>
-        <div><span id="event40"></span><time id="time40"></time></div>
-        <div id="tape40" role="slider" aria-label="动作进度" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0" tabindex="0" title="拖动暂停查看　·　方向键逐帧　·　空格继续"><i></i></div>
-      </div>
-    </aside>
-    <div class="orbitTip40">拖动旋转　·　滚轮缩放　·　双击复位</div>
-  </dialog>
-  <script src="runtime-01.js"></script>
-<script src="transfer83.js"></script>
-<script src="loader.js" data-banks="reports.js=RidgeReports+RidgeFoley armory64-sound.js=RidgeGun64 aria-data.js=Aria17 coda-sound.js=CodaSound45 vocalise64-data.js=EncoreVowels64 curvet-sound.js=CarriageSound52 park-sound.js=ParkScore17 tines58-data.js=Tines58 gallery38-data.js=EncoreLenses promenade38-data.js=PromenadeLenses water-sound43.js=Aqueduct43 waterflux-data.js=WaterFlux43 wingflux-data.js=TwinFlux42 northflux-data.js=NorthFlux41 atrium-lenses43.js=AtriumLenses wing-lenses42.js=WingLenses north-lenses41.js=NorthHallLenses" data-keys="studio burnish27_rough wardrobe loom26_rough damask40_rough Arsenal63GLB spectrum sky soldier soldier_tac m4a1 s1 s2 s3 s4 s5 arms_basecolor.webp arms_normal.webp dirty_concrete_diff dirty_concrete_rough dirty_concrete_nor_gl rusty_metal_diff rusty_metal_rough concrete_floor_diff concrete_floor_nor_gl concrete_floor_rough corrugated_iron_diff corrugated_iron_nor_gl corrugated_iron_rough" data-late="encore-data.js=EncoreGLB park-data.js=PromenadeGLB cadenza60-data.js=Cadenza60GLB main46-data.js=Gant46GLB atrium-data.js=AtriumGLB wing-data.js=WingGLB northhall-data.js=NorthHallGLB weather-data.js=AtelierWeather clouds-data.js=AtelierClouds ballast-data.js=AtelierBallast"></script>
-<script src="start83.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>命运3 · 网页试玩</title>
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><link rel="preload" href="midway85.webp" as="image" fetchpriority="high">
+<script src="entry85.js" defer></script>
+<style>*{box-sizing:border-box}html{color-scheme:dark;min-height:100%;background:#100f14}body{margin:0;font-family:Microsoft YaHei UI,PingFang SC,system-ui,sans-serif;color:#fff6e3;--a:#f2d297;--soft:#d4ced0;--margin:clamp(30px,6.2vw,136px);min-height:100svh;display:flex;flex-direction:column;isolation:isolate}.stage,.stage:before,.stage:after{position:fixed;inset:0;z-index:-1;content:"";pointer-events:none}.stage{overflow:hidden;background:linear-gradient(105deg,#151319,#8b7166)}.stage:before{background:center center/cover no-repeat url(midway85.webp);transform-origin:center;transform:scale(1.26) translate(9%);z-index:0}.stage:after{z-index:1;background:linear-gradient(90deg,rgba(9,9,15,.98),rgba(11,10,16,.82) 24%,rgba(16,11,18,.25) 53%,transparent 80%),linear-gradient(180deg,rgba(6,5,10,.6),transparent 24%,transparent 68%,rgba(8,7,12,.82))}header,footer{display:flex;align-items:center;gap:14px;margin:0 var(--margin);font-size:12px;letter-spacing:.18em;text-shadow:0 1px 6px #151017}header{padding:clamp(22px,4.2vh,56px) 0 0;color:#f4dfc1}header svg{width:52px;height:39px;color:var(--a)}header span{border-left:1px solid #f8ddb077;padding-left:16px}header small{letter-spacing:.1em;opacity:.86;font-size:11px}main{margin:auto var(--margin);width:min(435px,86vw);padding:clamp(22px,4vh,64px) 0}h1{display:flex;margin:0;align-items:baseline;line-height:.98;letter-spacing:.12em;font-family:STSong,SimSun,serif;font-size:clamp(64px,min(10.8vh,8vw),122px);text-shadow:0 4px 37px #ffbf7c2e}h1 i{font: 1.27em/.8 Georgia,serif;color:var(--a);margin-left:-.03em}h2{font-weight:500;font-size:13px;color:var(--a);letter-spacing:.28em;margin:clamp(16px,5vh,56px) 0 12px;display:flex;align-items:center;gap:16px}h2:after{content:"";height:1px;background:linear-gradient(90deg,#f6d4996b,transparent);flex:1}nav{display:grid;gap:clamp(5px,1.1vh,16px)}nav a{--ink:#fff8e9;--mark:#edce95;display:grid;grid-template-columns:45px 1fr 16px;align-items:center;gap:16px;text-decoration:none;color:var(--ink);padding:clamp(11px,1.8vh,22px) 22px;background:linear-gradient(95deg,#242126e8,#191821bd);border:1px solid #ffe9c433;border-left:2px solid #b49a6f;transition:transform .16s,background-color .16s}nav a:first-child,nav a:is(:hover,:focus-visible){--ink:#281e1c;--mark:#694921;background:linear-gradient(101deg,#ffe8b9,#e5b878);border-color:#ffeec8;box-shadow:0 4px 28px #1a0c0f22}nav:has(a:not(:first-child):is(:hover,:focus-visible)) a:first-child{--ink:#fff8e9;--mark:#edce95;background:linear-gradient(95deg,#242126e8,#191821bd);border-color:#ffe9c433}nav a:focus-visible{outline:2px solid #fff;outline-offset:4px}nav a:is(:hover,:focus-visible){transform:translate(6px)}nav svg{width:39px;height:39px;fill:none;stroke:var(--mark);stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}nav b{font-weight:650;font-size:clamp(17px,2.3vh,24px);letter-spacing:.09em;line-height:1.24}nav small{display:block;font-size:12px;margin-top:5px;letter-spacing:.09em;font-weight:400;opacity:.86}nav i{width:10px;height:10px;transform:rotate(45deg);border:solid var(--mark);border-width:1.6px 1.6px 0 0}footer{justify-content:space-between;font-size:12px;color:#efe6db;line-height:1.8;padding-bottom:clamp(18px,4.2vh,48px);letter-spacing:.1em}footer span{display:flex;align-items:center;gap:10px}footer svg{width:22px;fill:none;stroke:var(--a);stroke-width:1.4}@media(max-width:760px){.stage:before{transform:scale(1.32);background-position:56% 50%}.stage:after{background:linear-gradient(90deg,#090910d4,#100a1240),linear-gradient(0deg,#090910e6,transparent)}main{max-width:100%;width:auto}header small{margin-left:auto}nav a{padding:13px 14px;grid-template-columns:38px 1fr 14px;gap:13px}footer{flex-wrap:wrap}nav svg{width:34px}footer small{display:none}}@media(max-height:650px)and (min-width:761px){main{padding:14px 0}h1{font-size:50px}h2{margin:12px 0}nav a{padding:8px 20px}header,footer{font-size:11px}header{padding-top:14px}footer{padding-bottom:14px}nav small{margin-top:2px}nav svg{width:31px;height:31px}}@media(prefers-reduced-motion:reduce){nav a{transition:none}}
+</style>
+</head>
+<body><div class="stage" aria-hidden="true"></div>
+<header><svg aria-hidden="true" viewBox="-98 -75 196 150"><ellipse rx="91" ry="36" transform="rotate(-27)" fill="none" stroke="currentColor" stroke-width="2.7"/><path fill="currentColor" d="M-59 31 -10-49H2L-45 31ZM-29 31 11-36 54 31H38L11-12-15 31ZM8 13l4-7 12 20H11L4 38H-7Z"/></svg><span>网页试玩</span><small>0.75</small></header>
+<main><h1>命运<i>3</i></h1>
+<h2>选择玩法</h2>
+<nav aria-label="选择玩法">
+<a href="play.html?mode=pve"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="18" r="15"/><circle cx="22" cy="18" r="11.4"/><circle cx="22" cy="18" r="2.6"/><path d="M11 39 22 18l11 21M17 39h10M22 3v12M7 18h12m6 0h12M11.5 7.5l21 21m0-21-21 21"/></svg><b>剧情副本<small>机械失乐园　·　PVE</small></b><i></i></a>
+<a href="play.html?mode=pve&amp;activity=endless"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="m22 2 16 9v15L22 42 6 26V11zM6 11l16 10 16-10M6 19l16 11 16-11M22 30v12"/><path d="m16 10 6-4 6 4-6 4z"/></svg><b>无尽深渊<small>抵御浪潮，构筑词条　·　PVE</small></b><i></i></a>
+<a href="play.html?mode=pvp"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="m4 6 13 8v13L4 19zm36 0-13 8v13l13-8zM4 25l18 12 18-12M22 7v13m0 6v2"/></svg><b>团队竞技<small>双塔枢纽　·　人机对战</small></b><i></i></a>
+<a href="play.html?mode=training&amp;map=range"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="15"/><circle cx="22" cy="22" r="9"/><circle cx="22" cy="22" r="2"/><path d="M22 1v9m0 24v9M1 22h9m24 0h9"/></svg><b>训练靶场<small>自由射击　·　试用觉醒武器</small></b><i></i></a>
+</nav></main>
+<footer><span><svg aria-hidden="true" viewBox="0 0 26 20"><rect x="1" y="3" width="24" height="14" rx="2"/><path d="M4 7h2m2 0h2m2 0h2m2 0h2m2 0h2M4 10h2m2 0h2m2 0h2m2 0h2m2 0h2M7 13h12"/></svg>电脑键鼠　·　浏览器直接游玩</span><small>ESC　游戏菜单</small></footer>
 </body></html>
