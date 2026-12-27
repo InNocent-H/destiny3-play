@@ -1,0 +1,38 @@
+命运3　·　网页试玩版　|　素材与许可
+模型经过重新着色、动画重定向、姿态烘焙、压缩和场景组合。音频经过节选、剪辑与混音。各素材权利归原作者所有。
+大厅音乐由 OpenAI Sound 生成。击杀反馈取自所提供的《无畏契约》默认击杀音录屏。https://wiki.playvalorant.com/en-us/Kill_Banners
+本地版五段击杀音取自用户提供的 VALORANT Wiki · Kill Banners (https://wiki.playvalorant.com/en-us/Kill_Banners) 默认击杀音录屏，原音效来自《无畏契约》。只保留击杀提示音，未包含视频画面。
+以下 Freesound 录音均按 CC0 (https://creativecommons.org/publicdomain/zero/1.0/) 发布。项目使用作者公开提供的 HQ MP3 版本，原始素材位于 art/audio。art/report.py 对片段切分、均衡并重混为 48 kHz，reports.js 用于游戏离线加载。
+- SuperPhat 的 Ar15-Real Recording (https://freesound.org/people/SuperPhat/sounds/432366/)、AssaultRifle2 (https://freesound.org/people/SuperPhat/sounds/404561/) 和 BurstFire (https://freesound.org/people/SuperPhat/sounds/424630/) 用于枪口起音、低频主体、动作与尾音。包含原作者制作的后期处理和混合录音。
+- wadaltmon 的 AR15 Various Sounds (https://freesound.org/people/wadaltmon/sounds/263513/)、TampaJoey 的 LoadMagazine (https://freesound.org/people/TampaJoey/sounds/588734/) 和 qubodup 的 Assault Rifle Reload (https://freesound.org/people/qubodup/sounds/815879/) 用于弹匣、操作件和复位。后者由 qubodup 重新剪辑 serøtōnin 的两组 CC0 录音。
+- khenshom 的 Fabric Rustle and Shuffle (https://freesound.org/people/khenshom/sounds/527698/) 用于持枪、抵肩和换弹时的衣料摩擦。
+- cryanrautha 的 CLARKS Punch Hits body blows around the room (https://freesound.org/people/cryanrautha/sounds/369324/) 用于命中与受击底层。
+- Nox_Sound 的 Object_Bullet_Shell_Concrete (https://freesound.org/people/Nox_Sound/sounds/490309/) 提供五段近距离弹壳落地录音。擦身音由开火瞬态与衣料摩擦重新处理。
+## 角色、手臂和第一人称道具
+
+以下美术资源采用 Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)，使用 cktang88 / 3d-fps (https://github.com/cktang88/3d-fps) 整理的 glTF 版本。部分资源在组合文件中，实际场景只显示其中一部分。
+
+- DJMaesen / bumstrum · FPS Arms (https://sketchfab.com/3d-models/fps-arms-9452ce4cddde4110a4fd73e555a8e412)
+- ccransh · Animation A (https://sketchfab.com/3d-models/fps-ak-74m-animations-94be8385c402474cacd39bc096c6ca14) · Animation B (https://sketchfab.com/3d-models/fps-pistol-animations-0d7a343dcb6f401197a73c91aee93f6d) · Animation C (https://sketchfab.com/3d-models/fps-animations-sniper-rifle-c15ae8393d824f5b929e3f69691cdd31)
+- Firewarden · M4A1 (https://sketchfab.com/3d-models/m4a1-40d8ef818c7549a896371cbb1f64fec6)
+- valterjherson1 · Generic Red Dot (https://sketchfab.com/3d-models/generic-red-dot-scope-rifle-attachment-lowpoly-8bf2794c30d04fa0aed1e3df92cd8a9e) · Holo (https://sketchfab.com/3d-models/eotech-exps3-0-holographic-weapon-sight-lowpoly-45e4fcdfb1b34756ab9e866564a12f66)
+- Argentavisss · Optic A (https://sketchfab.com/3d-models/advanced-combat-optical-gunsight-game-ready-4675fc83ccc54c018d4d03ee1709e8f5)
+- ense7en · Optic B (https://sketchfab.com/3d-models/nightforce-atacr-4-20x50-f1-riflescope-2ae2ddbc7ee049e3afcc3117f4ce6aa5)
+- BAMEN · Military Soldier Rigged (https://sketchfab.com/3d-models/free-military-soldier-rigged-e9c56308a67d4a3db62e914fafa4d198)
+- DanlyVostok / 1799danly · Military Tactical Suit (https://sketchfab.com/3d-models/military-tactical-suit-lowpolygameready-ef698ce36b1545a78ce592dd3db4c7ed)
+
+动画来源包括 Quaternius (https://quaternius.com/) Universal Animation Library Standard 1 & 2（CC0）。组合文件里另有未调用的动作片段，100STYLE / Ian Mason 等原始出处见上述整理项目。
+
+## 场景与音效
+
+Poly Haven (https://polyhaven.com/license) 的 CC0 全景、材质和道具经过缩放和转码。素材包括 quarry_03、dirty_concrete、concrete_floor、gravelly_sand、rusty_metal、corrugated_iron、rock_face_03、old_military_crate、old_tyre、portable_generator、barrel_03、wooden_crate_02、concrete_road_barrier 和 concrete_road_barrier_02。
+
+OpenGameArt 的 CC0 录音经裁剪、叠加与混音。NX07-stereo13.wav 使用同一组录音和程序合成声音，由游戏音频模块生成。感谢 kurt 的 Gunshots (https://opengameart.org/content/gunshots)、SpringySpringo 的 Gun Reload Sounds (https://opengameart.org/content/gun-reload-sounds) 和 BMacZero 的 Gun Reload Sound Effects (https://opengameart.org/content/gun-reload-sound-effects)。
+
+### 0.14 增补拟音
+
+foley.js 包含选取的 21 个 CC0 文件。布料、皮带、皮革、金属扣件来自 Kenney · RPG Audio (https://kenney.nl/assets/rpg-audio)，通过 CC0 Sounds 镜像 (https://cc0-sounds.exi.software/collection/kenney_rpgaudio/) 获取。碰撞与碎裂来自 75 CC0 Breaking Falling Hit SFX (https://cc0-sounds.exi.software/collection/75-cc0-breaking-falling-hit-sfx/)。保留原始文件名作为库键，游戏运行时调节采样起点、频段、声道位置、音量和尾音。参考视频只用于对照动作和听感。试听与实机录屏的音频由项目自身生成。
+
+## 运行库
+
+Three.js r160 (https://github.com/mrdoob/three.js/blob/r160/LICENSE) 及其 glTF 工具、meshoptimizer (https://github.com/zeux/meshoptimizer/blob/master/LICENSE.md) 使用 MIT 许可，详见 vendor 目录。
